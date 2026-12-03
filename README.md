@@ -31,7 +31,7 @@ Windows users can compare the SHA-256 value in `BUILD-INFO.txt` with
 
 | Platform | Package | Status |
 | --- | --- | --- |
-| macOS 12+ Apple Silicon | `.dmg` and `.zip` | Developer ID signed; not notarized in the current beta |
+| macOS 12+ Apple Silicon | `.dmg` and `.zip` | Developer ID signed and notarized by Apple |
 | Windows 10/11 x64 | NSIS `.exe` | Unsigned; SmartScreen may warn |
 | Linux x86_64 | `.AppImage` and `.deb` | Unsigned |
 
@@ -45,15 +45,15 @@ service. Python, Node.js and a repository checkout are not required. See
 - Ollama / OJP AI Engine and the approved OJP AI model for answer generation.
 - Poppler for PDF extraction and Tesseract for OCR (optional; install through
   your operating system or deployment).
-- A local or private OJP AI Engine endpoint. The 0.9.1 beta is strict-local and
+- A local or private OJP AI Engine endpoint. The 0.9.1 release is strict-local and
   does not enable external AI providers or cloud fallback.
 
 ## Licensing and subscriptions
 
-OJP AI Platform is licensed, not sold. The public beta is free to evaluate.
+OJP AI Platform is licensed, not sold. The release is free to evaluate.
 Planned paid plans and enterprise licensing are described on the product page.
 Self-serve Stripe checkout, central activation and automatic renewals are not
-enabled in the 0.9.1 desktop beta; do not enter payment details into an
+enabled in the 0.9.1 desktop release; do not enter payment details into an
 unverified page. Paid pilots and enterprise deployments require a written OJP
 agreement. See [EULA.txt](EULA.txt) and
 [docs/LICENSING.md](docs/LICENSING.md).
@@ -64,16 +64,17 @@ third-party AI inference charges.
 
 ## Security and limitations
 
-- The macOS beta is Developer ID signed but **not notarized** because Apple
-  notarization credentials were not available for this build.
-- The Windows and Linux beta packages are **unsigned** unless a release note
+- The macOS app and DMG are Developer ID signed, notarized by Apple and
+  stapled. Every nested executable and library is signed with the hardened
+  runtime and a secure timestamp.
+- The Windows and Linux packages are **unsigned** unless a release note
   explicitly says otherwise.
 - No SRA approval, ISO 27001 certification, penetration-test certification or
   GDPR certification is claimed.
 - Matter and ethical-wall features are disabled by default and require a
   documented security review and independent penetration testing before live
   confidential legal work.
-- No telemetry is included in the desktop beta.
+- No telemetry is included in the desktop release.
 
 ## Third-party notices
 
