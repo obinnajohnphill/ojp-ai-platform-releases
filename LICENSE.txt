@@ -1,0 +1,8 @@
+OJP AI Platform is proprietary software.
+
+Copyright © 2026 OJP Applications Ltd. All rights reserved.
+
+No open-source licence is granted for OJP AI Platform source code, backend,
+security implementation or licensing logic. The complete end-user licence is in
+EULA.txt. Third-party components remain subject to their own licences; see
+THIRD-PARTY-NOTICES.txt.

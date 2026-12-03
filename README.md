@@ -1,12 +1,81 @@
-# OJP AI Platform downloads
+# OJP AI Platform — official releases
 
-Public desktop downloads for **OJP AI Platform**, published by
+Public installation packages and licence information for **OJP AI Platform**, a
+proprietary, private, evidence-grounded knowledge platform from
 [OJP Applications Ltd](https://ojpapps.com).
 
-- Product page: https://ojpapps.com/ojp-ai-platform
-- Latest beta: [v0.9.1](https://github.com/obinnajohnphill/ojp-ai-platform-downloads/releases/tag/v0.9.1)
-- Support: hello@ojpapps.com
+- **Product page:** https://ojpapps.com/ojp-ai-platform
+- **Latest release:** https://github.com/obinnajohnphill/ojp-ai-platform-releases/releases
+- **Support:** hello@ojpapps.com
+- **Security reports:** see [SECURITY.md](SECURITY.md)
 
-The macOS package is Developer ID signed. The 0.9.1 build is **not notarized**;
-see the release `BUILD-INFO.txt` for checksums, signing status and known
-limitations. Windows and Linux packages are not published in this beta.
+This repository contains **only compiled installation packages, release notes,
+checksums, public documentation and required third-party notices**. It does not
+contain OJP source code. OJP AI Platform is not open-source software. See
+[EULA.txt](EULA.txt).
+
+## Download and verify
+
+Download the package for your platform from the latest GitHub Release. Every
+release includes `SHA256SUMS`; verify it before installing:
+
+```bash
+# macOS / Linux
+shasum -a 256 -c SHA256SUMS
+```
+
+Windows users can compare the SHA-256 value in `BUILD-INFO.txt` with
+`Get-FileHash <installer>.exe -Algorithm SHA256`.
+
+## Supported packages
+
+| Platform | Package | Status |
+| --- | --- | --- |
+| macOS 12+ Apple Silicon | `.dmg` and `.zip` | Developer ID signed; not notarized in the current beta |
+| Windows 10/11 x64 | NSIS `.exe` | Unsigned; SmartScreen may warn |
+| Linux x86_64 | `.AppImage` and `.deb` | Unsigned |
+
+The desktop app bundles its own local backend and starts a loopback-only
+service. Python, Node.js and a repository checkout are not required. See
+[docs/INSTALL.md](docs/INSTALL.md).
+
+## Runtime requirements
+
+- macOS 12+, Windows 10/11 or a modern x86_64 Linux distribution.
+- Ollama / OJP AI Engine and the approved OJP AI model for answer generation.
+- Poppler for PDF extraction and Tesseract for OCR (optional; install through
+  your operating system or deployment).
+- A local or private OJP AI Engine endpoint. The 0.9.1 beta is strict-local and
+  does not enable external AI providers or cloud fallback.
+
+## Licensing and subscriptions
+
+OJP AI Platform is licensed, not sold. The public beta is free to evaluate.
+Planned paid plans and enterprise licensing are described on the product page.
+Self-serve Stripe checkout, central activation and automatic renewals are not
+enabled in the 0.9.1 desktop beta; do not enter payment details into an
+unverified page. Paid pilots and enterprise deployments require a written OJP
+agreement. See [EULA.txt](EULA.txt) and
+[docs/LICENSING.md](docs/LICENSING.md).
+
+Your subscription does not override tenant isolation, role-based access,
+document ACLs or ethical walls. OJP subscription fees do not include
+third-party AI inference charges.
+
+## Security and limitations
+
+- The macOS beta is Developer ID signed but **not notarized** because Apple
+  notarization credentials were not available for this build.
+- The Windows and Linux beta packages are **unsigned** unless a release note
+  explicitly says otherwise.
+- No SRA approval, ISO 27001 certification, penetration-test certification or
+  GDPR certification is claimed.
+- Matter and ethical-wall features are disabled by default and require a
+  documented security review and independent penetration testing before live
+  confidential legal work.
+- No telemetry is included in the desktop beta.
+
+## Third-party notices
+
+See [THIRD-PARTY-NOTICES.txt](THIRD-PARTY-NOTICES.txt). Required third-party
+licences are also included in the application packages.

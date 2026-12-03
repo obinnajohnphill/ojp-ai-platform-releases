@@ -1,0 +1,142 @@
+OJP AI PLATFORM — PROPRIETARY END-USER LICENCE AGREEMENT
+
+Copyright © 2026 OJP Applications Ltd. All rights reserved.
+
+OJP Applications Ltd, a company registered in England with company number
+12530029 and registered office at 5 Frederick Beech Grove, Priorslee, Telford,
+Shropshire, TF2 9YH, England ("OJP", "we", "us"), licenses the OJP AI Platform
+software, documentation and associated materials (the "Software") only on the
+terms below. The Software is proprietary commercial software. It is not open
+source, and no source-code licence is granted except as expressly stated in a
+separate written agreement signed by OJP.
+
+1. LICENCE GRANT
+
+Subject to payment of applicable fees and compliance with this agreement, OJP
+grants you a limited, non-exclusive, non-transferable, revocable licence to
+install and use the Software for your internal business purposes during the
+applicable subscription or evaluation term. The licence is limited to the
+numbers of users, devices, workspaces, documents and other allowances stated in
+the order, plan or entitlement token. Free evaluation use is limited to the
+evaluation scope and period notified by OJP.
+
+2. RESTRICTIONS
+
+You must not, except to the extent permitted by applicable law that cannot be
+excluded by contract:
+
+(a) copy, distribute, sublicense, rent, lease, lend, sell, resell or otherwise
+    make the Software available to a third party;
+(b) provide the Software as a service to third parties, or use it to operate a
+    competing commercial service;
+(c) remove or obscure copyright, trademark or proprietary notices;
+(d) reverse engineer, decompile, disassemble or attempt to derive source code,
+    algorithms, licence-signing keys or other trade secrets;
+(e) bypass, disable or interfere with licence enforcement, authentication,
+    tenant isolation, access controls, ethical walls or audit logging;
+(f) use the Software to violate law, professional obligations, third-party
+    rights or applicable sanctions; or
+(g) use the Software to process live confidential legal matter data unless the
+    deployment has completed the security review and independent penetration
+    testing required by OJP and your organisation has approved that use.
+
+3. SUBSCRIPTIONS, FEES AND CANCELLATION
+
+Paid plans are sold as recurring subscriptions through OJP's authorised payment
+processor or a written enterprise order. Prices, billing intervals, taxes,
+renewal terms, cancellation rights and refunds are those shown at purchase or in
+the applicable order. Unless a separate agreement says otherwise, subscriptions
+renew automatically until cancelled. Cancellation stops future renewal charges;
+it does not automatically delete customer data. OJP will provide the export,
+read-only and deletion options described in the applicable plan and privacy
+notice. Failure to pay may result in suspension of premium features after any
+notice required by law.
+
+Enterprise, self-hosted and offline licences are governed by the signed order and
+any enterprise licence schedule. Where those documents conflict with this
+agreement, the signed enterprise documents prevail for that deployment.
+
+4. CUSTOMER DATA AND PRIVACY
+
+You retain ownership of documents and other content you upload to your
+deployment ("Customer Data"). You grant OJP only the limited rights needed to
+provide support or perform an agreed service. OJP's handling of personal data is
+described in the OJP AI Platform Privacy Policy at
+https://ojpapps.com/ojp-ai-platform/privacy. Customer-controlled deployments are
+operated by you; you are responsible for lawful processing, access control,
+retention, backups and security configuration.
+
+5. THIRD-PARTY COMPONENTS
+
+The Software includes or depends on third-party components, including open-source
+libraries, fonts, Electron/Chromium and model weights. Those components remain
+under their own licences. OJP's proprietary licence does not limit your rights
+under, or replace, those third-party licences. Required notices are included in
+THIRD-PARTY-NOTICES and with the distribution. The OJP AI Model is built from a
+third-party base model; OJP does not claim ownership of the foundation model
+weights.
+
+6. INTELLECTUAL PROPERTY
+
+OJP and its licensors own all intellectual property rights in the Software,
+including the proprietary backend, security implementation, licensing logic,
+user interface, documentation, trademarks and OJP AI Model configuration. No
+rights are granted except those expressly stated in this agreement. You may not
+use OJP names, logos or product marks without written permission, except for
+factual references permitted by law.
+
+7. SUPPORT AND UPDATES
+
+Support, maintenance, updates and service levels are provided only as stated in
+the applicable plan or written agreement. OJP may provide updates and may require
+you to install a supported version to receive security fixes. OJP is not
+obligated to support modified Software or unsupported environments.
+
+8. WARRANTY AND LIABILITY
+
+To the maximum extent permitted by law, the Software is provided "as is" and
+"as available", without warranties of merchantability, fitness for a particular
+purpose, accuracy, security or non-infringement. OJP does not warrant that the
+Software will be uninterrupted or error-free or that AI outputs will be accurate.
+You must review AI outputs and citations before relying on them.
+
+To the maximum extent permitted by law, OJP is not liable for indirect,
+incidental, special, consequential or punitive loss, or for loss of profits,
+revenue, business, goodwill, data or anticipated savings. Nothing in this
+agreement excludes or limits liability for death or personal injury caused by
+negligence, fraud, fraudulent misrepresentation, or any liability that cannot
+lawfully be excluded. OJP's aggregate liability under a paid order is limited to
+the fees paid for the Software in the twelve months before the claim, unless the
+applicable order states otherwise.
+
+9. TERMINATION
+
+This agreement terminates automatically if you materially breach it and fail to
+remedy the breach within 30 days of notice, or immediately if you breach the
+restrictions in section 2. On termination you must stop using the Software and
+delete copies you control, except for backup copies required by law and Customer
+Data that you are entitled to export. Sections that by their nature should
+survive termination will survive.
+
+10. EXPORT AND SANCTIONS
+
+You must comply with applicable export-control and sanctions laws. You may not
+use the Software in a country or by a person subject to UK, EU, US or UN
+sanctions, or for prohibited military, nuclear, chemical, biological or missile
+applications.
+
+11. GOVERNING LAW
+
+This agreement is governed by the laws of England and Wales. The courts of
+England and Wales have exclusive jurisdiction, except that either party may seek
+injunctive relief in any competent court to protect its intellectual property or
+confidential information. If you are a consumer, this does not deprive you of
+mandatory consumer protections in your country of residence.
+
+12. CONTACT
+
+OJP Applications Ltd, 5 Frederick Beech Grove, Priorslee, Telford, Shropshire,
+TF2 9YH, England. Email: hello@ojpapps.com. Web: https://ojpapps.com.
+
+This licence applies to OJP AI Platform version 0.9.1-beta. Enterprise terms
+may supplement it. Third-party licence obligations must be preserved.
