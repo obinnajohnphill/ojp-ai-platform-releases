@@ -45,17 +45,19 @@ service. Python, Node.js and a repository checkout are not required. See
 - Ollama / OJP AI Engine and the approved OJP AI model for answer generation.
 - Poppler for PDF extraction and Tesseract for OCR (optional; install through
   your operating system or deployment).
-- A local or private OJP AI Engine endpoint. The 0.9.1 release is strict-local and
+- A local or private OJP AI Engine endpoint. The 1.0.0 release is strict-local and
   does not enable external AI providers or cloud fallback.
 
 ## Licensing and subscriptions
 
-OJP AI Platform is licensed, not sold. The release is free to evaluate.
-Planned paid plans and enterprise licensing are described on the product page.
-Self-serve Stripe checkout, central activation and automatic renewals are not
-enabled in the 0.9.1 desktop release; do not enter payment details into an
-unverified page. Paid pilots and enterprise deployments require a written OJP
-agreement. See [EULA.txt](EULA.txt) and
+OJP AI Platform is licensed, not sold. Professional and Team subscriptions can
+be purchased self-serve through the OJP account checkout at
+https://ojpapps.com/account/. Business and Enterprise plans require a written
+OJP agreement. Subscriptions renew automatically through Stripe until cancelled.
+The 1.0.0 desktop app includes licence activation under Settings → Licence and
+first-run entitlement enforcement for new installations. Existing 0.9.1
+profiles keep their previous enforcement setting. Do not enter payment details
+into an unverified page. See [EULA.txt](EULA.txt) and
 [docs/LICENSING.md](docs/LICENSING.md).
 
 Your subscription does not override tenant isolation, role-based access,
