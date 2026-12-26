@@ -1,0 +1,29 @@
+OJP AI Platform 1.1.0 — desktop release
+App identifier: com.ojp.aiplatform
+Build date: 26 December 2026
+Source build commit: f168225 (docs follow-up 29cf5a4)
+Platforms: macOS 12+ Apple Silicon (arm64), Windows 10/11 x64, Linux x86_64/amd64
+
+Downloads
+- OJP-AI-Platform-1.1.0-arm64.dmg  203,084,728 bytes  sha256 eafb009bc9fa18c6c6c303d24657b981e7fee0283a8d32c6450689bab9ea2fef
+- OJP-AI-Platform-1.1.0-arm64.zip  194,422,931 bytes  sha256 b350abc4c9b2c0cd02ee626cfa3f097002d40667d5facc869339776db9333b4f
+- OJP-AI-Platform-Setup-1.1.0-x64.exe  194,558,874 bytes  sha256 3f1a72c6ceb13723497483538cfb025e0393d2350e830c205387c6ab1baf3a8a
+- OJP-AI-Platform-1.1.0-x86_64.AppImage  180,536,855 bytes  sha256 5d299b622363c34354cbcbdfcbf99439e4fc9198d7b0616bd0da6d8f46215e8f
+- OJP-AI-Platform-1.1.0-amd64.deb  144,526,392 bytes  sha256 a90626a7cfc9aeb3b448336c608e6ae0ce09f8c5cb8fdb9d03ece939cdb5d2ba
+
+Signing status
+- macOS: Developer ID signed (Obinna Johnphill, team PXB5V7FW3K), hardened runtime + timestamps; app and DMG notarized by Apple and stapled; Gatekeeper accepted.
+- Windows: UNSIGNED NSIS installer (founder-approved policy); SmartScreen may warn. 1.1.0 Windows backend bundles a Windows x86-64 embedded Python runtime + launcher verified structurally in the installer; native Windows execution/Defender smoke was not available on this host.
+- Linux: AppImage and deb OpenPGP signed and verified; native Ubuntu 24.04 container build. Verify SHA256SUMS-linux.txt + .asc and each .asc.
+
+What is new in 1.1.0
+- OJP Auto is the default selection and routes only to verified local OJP Model-family deployments from signed registry 2026.12.26.1; external providers require explicit deployment opt-in and per-request selection; never auto-selected or used as fallback.
+- Signed registry verification/refresh endpoint; hybrid lexical + OJP Embedding reranking; routing provenance in API/health/catalogue.
+- Retains cited-only sources, citation repair, upload safety scanner, ingestion fixes, bundled CA bundle and six-stage first-run setup wizard.
+- No verified OJP vision model, dedicated reranker weights or OJP-managed hosted inference service is claimed.
+
+Install
+macOS: open DMG, drag OJP AI Platform to Applications. Windows: run NSIS setup. Linux: run AppImage or install deb. Existing databases, licences and user-managed Ollama installations are preserved.
+
+Copyright © 2026 OJP Applications Ltd. All rights reserved.
+OJP AI Platform is proprietary software; see EULA.txt and THIRD-PARTY-NOTICES.txt.

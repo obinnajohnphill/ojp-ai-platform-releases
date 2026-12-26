@@ -1,3 +1,20 @@
+# OJP AI Platform Releases
+
+Public distribution repository for OJP Applications Ltd desktop releases.
+
+## Latest release: OJP AI Platform 1.1.0 (26 December 2026)
+
+OJP AI Platform 1.1.0 implements the OJP Sovereign AI Ecosystem: **Powered by
+OJP Model. OJP Models by default. External models by choice.** OJP Auto is the
+default selection, the signed OJP Model registry (2026.12.26.1) is verified and
+refreshable, and automatic routing/fallback uses only verified local OJP
+Model-family deployments. Optional external providers require explicit
+deployment opt-in and per-request selection; they are never auto-selected or
+used as fallback. macOS arm64 is Developer ID signed, notarized and stapled;
+Linux AppImage/deb are OpenPGP signed; Windows x64 NSIS is unsigned
+(founder-approved). See the v1.1.0 GitHub release assets, BUILD-INFO.txt,
+SHA256SUMS.txt, SHA256SUMS-linux.txt(.asc) and sbom.cdx.json.
+
 # OJP AI Platform — official releases
 
 Public installation packages and licence information for **OJP AI Platform**, a
