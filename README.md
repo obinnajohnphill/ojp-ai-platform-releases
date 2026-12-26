@@ -2,18 +2,39 @@
 
 Public distribution repository for OJP Applications Ltd desktop releases.
 
-## Latest release: OJP AI Platform 1.1.0 (26 December 2026)
+## Latest release: OJP AI Platform 1.2.0 (26 December 2026)
 
-OJP AI Platform 1.1.0 implements the OJP Sovereign AI Ecosystem: **Powered by
-OJP Model. OJP Models by default. External models by choice.** OJP Auto is the
-default selection, the signed OJP Model registry (2026.12.26.1) is verified and
-refreshable, and automatic routing/fallback uses only verified local OJP
-Model-family deployments. Optional external providers require explicit
-deployment opt-in and per-request selection; they are never auto-selected or
-used as fallback. macOS arm64 is Developer ID signed, notarized and stapled;
-Linux AppImage/deb are OpenPGP signed; Windows x64 NSIS is unsigned
-(founder-approved). See the v1.1.0 GitHub release assets, BUILD-INFO.txt,
-SHA256SUMS.txt, SHA256SUMS-linux.txt(.asc) and sbom.cdx.json.
+OJP AI Platform 1.2.0 adds OJP Vision 0.1.0 routing, optional OJP Reranker
+0.1.0 and signed registry `2026.12.26.2`: **Powered by OJP Model. OJP Models by
+default. External models by choice.** OJP Auto is the default selection and
+routes only to verified local OJP Model-family deployments; optional external
+providers require explicit deployment opt-in and per-request selection and are
+never auto-selected or used as fallback. OJP Vision is verified on macOS arm64;
+remote image URLs are rejected and unavailable vision fails safely. The
+optional OJP Reranker requires explicit configuration; deterministic hybrid
+retrieval remains default after a measured evaluation showed it was faster and
+more accurate. macOS arm64 is Developer ID signed, notarized and stapled;
+Linux AppImage/deb are OpenPGP signed and verified; Windows x64 NSIS is unsigned
+(founder-approved), rebuilt with unified NSIS 1.2.1 to fix the 1.1.0 installer
+crash and **validated natively on Windows**.
+
+Native Windows validation (run
+<https://github.com/obinnajohnphill/ojp-work-releases/actions/runs/52023589773>,
+Windows Server 2025 build 26100): upgrade 1.0.7 → 1.2.0 preserved database and
+config; version `1.2.0.0`; bundled backend selftest 1.2.0; `/health` `1.2.0`
+`STRICT_LOCAL`; registry `2026.12.26.2`; `/admin/ai/config` `ojp-auto`,
+external providers disabled, vision capability available and approved, default
+reranker `ojp-embedding-lexical-v1`; embedded Python 3.12.7; Defender custom
+scan 0 threats (runner antivirus enabled, real-time protection disabled by the
+hosted runner); uninstall exit 0.
+
+- Live signed registry: SHA-256 `b6e59df591516f6c892ff7d1fb8a4d9017305219369cb60b27b9c3abd2359039`, `.sig` verified.
+- Live `OJP-AI-Platform-1.2.0-arm64.dmg` fetched and SHA-256 matched `9505374c4b6819711d5d278cc79cc88206d9b534f6e5a22615a05620c19f7fb1` (203,121,234 bytes).
+- No automatic updater in 1.2.0; upgrades are manual and preserve database/config.
+- Limits: no OJP-managed hosted inference; no image-input UI in the desktop renderer; OJP Vision verified macOS arm64 only; mobile apps do not yet embed an on-device runtime.
+
+See the v1.2.0 GitHub release assets, BUILD-INFO.txt, SHA256SUMS.txt,
+SHA256SUMS-linux.txt(.asc) and sbom.cdx.json.
 
 # OJP AI Platform — official releases
 
@@ -50,7 +71,7 @@ Windows users can compare the SHA-256 value in `BUILD-INFO.txt` with
 | --- | --- | --- |
 | macOS 12+ Apple Silicon | `.dmg` and `.zip` | Developer ID signed and notarized by Apple |
 | Windows 10/11 x64 | NSIS `.exe` | Unsigned; SmartScreen may warn |
-| Linux x86_64 | `.AppImage` and `.deb` | Unsigned |
+| Linux x86_64 | `.AppImage` and `.deb` | OpenPGP signed and verified (key fingerprint ECD39471972E02C97FA953C9795F4FCD02840395) |
 
 The desktop app bundles its own local backend and starts a loopback-only
 service. Python, Node.js and a repository checkout are not required. See
@@ -62,8 +83,9 @@ service. Python, Node.js and a repository checkout are not required. See
 - Ollama / OJP AI Engine and the approved OJP AI model for answer generation.
 - Poppler for PDF extraction and Tesseract for OCR (optional; install through
   your operating system or deployment).
-- A local or private OJP AI Engine endpoint. The 1.0.0 release is strict-local and
-  does not enable external AI providers or cloud fallback.
+- A local or private OJP AI Engine endpoint. The 1.2.0 release defaults to `STRICT_LOCAL` and OJP Auto;
+  external providers are disabled unless a deployment explicitly opts in with
+  `AI_ALLOW_EXTERNAL_PROVIDERS=1` and selects them per request.
 
 ## Licensing and subscriptions
 
@@ -71,7 +93,7 @@ OJP AI Platform is licensed, not sold. Professional and Team subscriptions can
 be purchased self-serve through the OJP account checkout at
 https://ojpapps.com/account/. Business and Enterprise plans require a written
 OJP agreement. Subscriptions renew automatically through Stripe until cancelled.
-The 1.0.0 desktop app includes licence activation under Settings → Licence and
+The 1.2.0 desktop app includes licence activation under Settings → Licence and
 first-run entitlement enforcement for new installations. Existing 0.9.1
 profiles keep their previous enforcement setting. Do not enter payment details
 into an unverified page. See [EULA.txt](EULA.txt) and
@@ -86,8 +108,10 @@ third-party AI inference charges.
 - The macOS app and DMG are Developer ID signed, notarized by Apple and
   stapled. Every nested executable and library is signed with the hardened
   runtime and a secure timestamp.
-- The Windows and Linux packages are **unsigned** unless a release note
-  explicitly says otherwise.
+- Windows x64 packages are unsigned under founder-approved policy (SmartScreen
+  may warn). Linux packages are OpenPGP signed with key fingerprint
+  `ECD39471972E02C97FA953C9795F4FCD02840395`; verify `.asc` signatures and
+  `SHA256SUMS-linux.txt`.
 - No SRA approval, ISO 27001 certification, penetration-test certification or
   GDPR certification is claimed.
 - Matter and ethical-wall features are disabled by default and require a

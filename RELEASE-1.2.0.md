@@ -14,7 +14,7 @@ Released 26 December 2026 by OJP Applications Ltd.
 
 - 201 backend tests passed (4 optional live-integration tests skipped in unit run; prior release also executed live Ollama/PostgreSQL/pgvector/ClamAV tests and those test modules remain). Live 1.2.0 tests: HTTP `/vision/analyze` routed to OJP Vision via real Ollama and returned the correct chart answer; optional reranker run via llama.cpp returned cited answer with `ojp-reranker-cross-encoder-v1`; invalid image rejected 400.
 - Packaged macOS 1.2.0 app launched with isolated profile; bundled backend `/health` version 1.2.0, `STRICT_LOCAL`, OJP Auto default, external disabled, registry 2026.12.26.2, `/vision/analyze` 200 via bundled backend.
-- Windows 1.2.0 installer built natively structurally; native Windows install/launch validated separately in the release report.
+- Windows native validation passed (run 52023589773): 1.0.7 → 1.2.0 upgrade preserved config/database, app/backend 1.2.0 `STRICT_LOCAL` `ojp-auto`, registry 2026.12.26.2, vision approved, default reranker hybrid, Defender custom scan 0 threats, uninstall exit 0. 1.2.0 has no automatic updater; upgrades are manual. Live `arm64.dmg` SHA-256 matched `9505374c4b6819711d5d278cc79cc88206d9b534f6e5a22615a05620c19f7fb1`.
 - Disclosed limits: no OJP-managed hosted inference; no image-input UI in renderer; OJP Vision verified macOS arm64 only; mobile apps do not yet embed an on-device runtime; physical-device testing pending.
 
 ## Downloads
